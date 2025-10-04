@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WAWE</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@700&display=swap" rel="stylesheet">
+  
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@1,300&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital@1&display=swap" rel="stylesheet">
+  
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css">
+
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container">
+      <div class="header__inner">
+        <div class="header__logo">
+          <a class="header__logo-link" href="#">
+            <img class="header__logo-img" src="images/header-logo.svg" alt="header logo">
+          </a> 
+        </div> 
+        <nav class="nav">
+          <ul class="nav__list">
+            <li class="nav__item">
+              <a class="nav__link" href="#info">About</a>
+            </li>
+            <li class="nav__item">
+              <a class="nav__link" href="#conditions">Services</a>
+            </li>
+            <li class="nav__item">
+              <a class="nav__link" href="#packages">Price</a>
+            </li>
+            <li class="nav__item">
+              <a class="nav__link" href="#slider">Blog</a>
+            </li>
+            <li class="nav__item">
+              <a class="nav__link" href="#team">Team</a>
+            </li>
+            <li class="nav__item">
+              <a class="nav__link" href="#bid">Contacts</a>
+            </li>
+          </ul>
+        </nav>
+
+          <!-- burger menu button -->
+        <button class="header__btn">
+          <span class="burger-line"></span>
+        </button>
+        
+          <!-- burger menu -->
+        <div class="burger-menu rightside-menu--close">
+
+        <!-- close button -->
+          <button class="burger-menu__close">
+            <img class="burger-menu__img" src="images/krest.svg" alt="close img">
+          </button>
+        <!-- close button -->
+
+        <!-- content -->
+          <div class="burger-menu__inner">
+
+            <ul class="burger-menu__list">
+              <li class="burger-menu__item">
+                <a class="nav__link" href="#info">About</a>
+              </li>
+              <li class="burger-menu__item">
+                <a class="nav__link" href="#conditions">Services</a>
+              </li>
+              <li class="burger-menu__item burger-menu__item-green">
+                <a class="nav__link" href="#packages">Price</a>
+              </li>
+              <li class="burger-menu__item">
+                <a class="nav__link" href="#slider">Blog</a>
+              </li>
+              <li class="burger-menu__item">
+                <a class="nav__link" href="#team">Team</a>
+              </li>
+            </ul>
+
+            <div class="burger-menu__contact">
+              <h3 class="burger-menu__title">Contact</h3>
+              <div class="burger-menu__info">
+                <a class="burger-menu__tel" href="tel:+34674863788">+3 467 486-37-88</a>
+              </div>
+              <address class="burger-menu__address">Avenida grandes playas 79,<br>Corralejo la Oliva Fuerteventura,<br>Spain. 35660</address>
+              <ul class="burger-menu__social">
+                <li class="burger-menu__social-item">
+                  <a class="burger-menu__link" href="#">
+                    <img class="burger-menu__social-img" src="images/icon-instagram48.svg" alt="instagram">
+                  </a>
+                </li>
+                <li class="burger-menu__social-item">
+                  <a class="burger-menu__link" href="#">
+                    <img class="burger-menu__social-img" src="images/icon-youtube48.svg" alt="facebook">
+                  </a>
+                </li>
+                <li class="burger-menu__social-item">
+                  <a class="burger-menu__link" href="#">
+                    <img class="burger-menu__social-img" src="images/icon-facebook48.svg" alt="facebook">
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>  
+        </div>  
+
+      </div>
+      <h1 class="header__title">WAWE</h1>
+      <p class="header__text">Surf school in the Canary Islands</p>
+      <div class="header-pic">
+        <img src="images/header-pic.svg" alt="header pic">
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+
+    <section class="info" id="info">
+      <div class="container">
+        <h2 class="info__title general__title"> ABOUT THE SCHOOL, ABOUT SURFING, ABOUT THE CANARIES </h2>
+        <ul class="info__text">
+          <li class="info__item">
+            The Canary Islands are not accidentally called the European Hawaii - this is the ideal place for surfing fans: stable warm wind all year round, sandy beaches, kilometers of untouched spaces and transparent sea. And the real Mecca for surfers becomes Fuerteventura - the second largest island of the archipelago.
+          </li>
+          <li class="info__item info__none2">
+            While you only want to understand what surfing is, or have already experienced all the charm of riding the waves, but want to raise your level? Our surf school can offer training for any level of training.
+          </li>
+          <li class="info__item info__none">
+            It is here that the best place in Spain is where you can take surfing training. In addition to the fact that in winter and autumn huge Atlantic waves come here, Fuerteventura can also boast of many shallow calm lagoons, perfect for training beginner surfers.
+          </li>
+          <li class="info__item info__none">
+            Four hours of exciting classes per day will help you confidently conquer the waves, feel like a real surfer. It will be easy and simple with proper training.
+          </li>
+          <li class="info__item">
+            Surfing in the Canary Islands is available all year round - and waves, and suitable weather are always here. Moreover, a wave suitable for the level can be found by both a real pro and a beginner. It is no coincidence that it is believed that this place is best suited for training; it is possible to move to a new level without difficulties.
+          </li>
+          <li class="info__item info__none3">
+            The main advantages of our Russian school are the high quality of teaching and organization of classes, safety (all our clients are insured by Allianz), excellent equipment and equipment (provided for the entire course of training), including soft safe boards for beginners.
+          </li>
+          <li class="info__item">
+            Listing the advantages, one cannot ignore the fact that the beaches of Fuerteventura are the longest in the Canary Islands. As a result, it is impossible to imagine them crowded with tourists. You will only encounter those who, like you, will be interested in one goal - learning to surf. To be the best, you need to work hard and you will achieve your goal.
+          </li>
+          <li class="info__item">
+            First, we determine the level of riding and physical fitness and only then make a training program. And we can assure that after the training is over, you will not only get a lot of great sensations, but also this level will rise to a new level.
+          </li>
+        </ul>
+        </div>
+    </section>
+
+    <section class="conditions" id="conditions">
+      <div class="container">
+        <h2 class="conditions__title general__title">IN THE SCHOOL YOU WILL GET</h2>
+        <div class="conditions-top">        
+          <div class="accommodation">
+            <h3 class="accommodation__title conditions-top__title">ACCOMMODATION</h3>
+            <p class="accommodation__text conditions-top__text">Our surf school is located 100 m from the ocean coast. Guests have access to an outdoor pool and free Wi-Fi. The upper terrace offers a view of the ocean. The distance to the city center is 15 minutes.</p>
+          </div>
+          <div class="flight">
+            <h3 class="flight__title conditions-top__title">FLIGHT AND INSURANCE</h3>
+            <p class="flight__text conditions-top__text">All participants of the program are insured by the insurance company Allianz.<br>Flight from Tenerife to Lanzarote and back is included in the program cost</p>
+          </div>
+          <div class="education">
+            <h3 class="education__title conditions-top__title">TRAINING AND EQUIPMENT</h3>
+            <p class="education__text conditions-top__text">All equipment and equipment from well-known manufacturers and is provided for the entire course of the program. The training process begins with determining your level of riding</p>
+          </div>
+        </div>
+        <div class="conditions-bottom">          
+          <ul class="visit__list">
+            <li class="visit__item">
+              <div class="progress-bar">
+                <div class="progress-fill" data-percent="85"></div>
+                <span class="progress-value">85%</span>
+              </div>
+              <p class="visit__text">Came for the second time</p>
+            </li>
+            <li class="visit__item">
+              <div class="progress-bar">
+                <div class="progress-fill" data-percent="95"></div>
+                <span class="progress-value">95%</span>
+              </div>
+              <p class="visit__text">Learned to ride</p>
+            </li>
+            <li class="visit__item">
+              <div class="progress-bar">
+                <div class="progress-fill" data-percent="99"></div>
+                <span class="progress-value">99%</span>
+              </div>
+              <p>Satisfied customers</p>
+            </li>
+          </ul>
+          <div class="methodology">
+            <p class="methodology__text">A huge advantage of our school is our own teaching methodology. We have developed our own style of teaching surfing, which allows beginners to get on the board as quickly as possible.</p>
+            <p class="methodology__text">It is our methodology and our instructors that allowed us to pass the certification of the Canary Islands Surfing Federation - FEDERACIÓN CANARIA DE SURF. This means that our school meets all world standards. Re-certification is carried out annually and this allows us to always strive to improve training.</p>
+          </div>
+        </div>
+      </div>
+    </section>  
+
+    <section class="peaks">     
+      <div class="container">
+        <h2 class="general__title peaks__title">CONQUER THE PEAKS</h2>
+        <div class="peaks__inner">          
+          <ul class="peaks__list">           
+            <li class="peaks__item">
+              <p class="peaks__text">The instructors of our surf school are among the best surfers in the Canary Islands. Among them is the European longboard champion, who will be happy to share experience with both beginners and more experienced surfers. All members of the teaching staff are certified members of the Canary Islands Surfing Federation. Some of them know Russian, which definitely positions us as a Russian surf school abroad!</p>
+            </li>
+            <li class="peaks__item">
+              <p class="peaks__text">The entire coaching staff regularly participates in seminars and advanced training courses, which are held around the world by various well-known surf clubs and federations. Therefore, in our surf school you can be calm: you are trained by the best coaches!</p>
+            </li>
+            <li class="peaks__item">
+              <p class="peaks__text">The methodology of teaching surfing is designed for both beginners, intermediate surfers, and TOP-level surfers. Coaches find an approach to everyone, despite the fact that surfing training in our school is conducted in groups. However, we offer personal surfing lessons - only you and the coach!</p>
+            </li>
+            <li class="peaks__item">
+              <p class="peaks__text peaks__none">As they progress, surfers learn to make turns, cut back (sharp turns to the wave) and other maneuvers. It is important to remember that surfing requires respect for the ocean and other surfers - following the rules of priority on the wave and etiquette in the lineup makes this sport safe and enjoyable for everyone!</p>
+            </li>
+          </ul>
+          <div class="peaks__img">
+            <img class="peaks-img" src="images/surfing-img2.jpg" alt="surfing img">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery">
+      <div class="container">
+        <h2 class="general__title gallery__title">GALLERY</h2>
+        <nav class="gallery-nav">
+          <ul class="gallery-nav__list">
+            <li class="gallery-nav__item">
+              <a class="gallery-nav__link" data-filter="all" href="#!">ALL</a>
+            </li>
+            <li class="gallery-nav__item">
+              <a class="gallery-nav__link active" data-filter="tourists" href="#!">TOURISTS</a>
+            </li>
+            <li class="gallery-nav__item">
+              <a class="gallery-nav__link" data-filter="tourists" href="#!">NATURE</a>
+            </li>
+            <li class="gallery-nav__item">
+              <a class="gallery-nav__link" data-filter="tourists" href="#!">PROS</a>
+            </li>
+          </ul>
+        </nav>
+
+        <ul class="gallery-foto__list">
+          <li class="gallery-foto__item" data-category="tourists">
+            <img class="gallery-foto__img" src="images/foto-1.jpg" alt="foto-1">
+          </li>
+          <li class="gallery-foto__item" data-category="tourists">
+            <img class="gallery-foto__img" src="images/foto-2.jpg" alt="foto-2">
+          </li>
+          <li class="gallery-foto__item" data-category="tourists">
+            <img class="gallery-foto__img" src="images/foto-3.jpg" alt="foto-3">
+          </li>
+          <li class="gallery-foto__item" data-category="tourists">
+            <img class="gallery-foto__img" src="images/foto-4.jpg" alt="foto-4">
+          </li>
+          <li class="gallery-foto__item" data-category="tourists">
+            <img class="gallery-foto__img" src="images/foto-5.jpg" alt="foto-5">
+          </li>
+          <li class="gallery-foto__item" data-category="tourists">
+            <img class="gallery-foto__img" src="images/foto-6.jpg" alt="foto-6">
+          </li>
+        </ul>       
+          <button class="gallery-foto__btn">SHOW MORE</button>       
+      </div>
+    </section>
+
+    <section class="idea">
+      <div class="container">
+        <blockquote class="idea__blockquote">
+          <p class="idea__text">«If you have any doubts – go surf.»</p>
+          <cite class="idea__name">Nat Young, the first World Surfing Champion</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="video">
+      <div class="container">
+        <div class="video__inner">
+          <img class="video__poster" src="images/video-poster.png" alt="poster">
+          <video class="video__content" src="videos/my-video.mp4"  preload="metadata"></video>
+          <img class="video__play" src="images/play2.svg" alt="play">
+          <img class="video__pause" src="images/pause.svg" alt="pause">
+        </div>
+      </div>
+    </section>
+
+    <section class="indicators">
+      <div class="container">
+        <ul class="indicators__list">
+          <li class="indicators__item">
+            <h3 class="indicators__title">450</h3>
+            <p class="indicators__text">tourists</p>
+          </li>
+          <li class="indicators__item">
+            <h3 class="indicators__title">2500</h3>
+            <p class="indicators__text">hours of riding</p>
+          </li>
+          <li class="indicators__item">
+            <h3 class="indicators__title">10</h3>
+            <p class="indicators__text">pro coaches</p>
+          </li>
+          <li class="indicators__item">
+            <h3 class="indicators__title">365</h3>
+            <p class="indicators__text">days a year</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="slider" id="slider">
+      <div class="container">
+        <h2 class="slider__title general__title">BLOG</h2>
+      </div>
+
+      <div class="slider__top">  
+        <div class="slider__top-item"> 
+          <div class="slider__top-inner"> 
+            <img class="slider__top-img" src="images/slider-img.jpg" alt="images">
+            <div class="slider__top-info">
+              <h2 class="slider__top-title">SURF TOUR</h2>
+              <p class="slider__top-text">things for rest and training</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="slider__top-item">  
+          <div class="slider__top-inner"> 
+            <img class="slider__top-img" src="images/slider-img.jpg" alt="images">
+            <div class="slider__top-info">
+              <h2 class="slider__top-title">The most important</h2>
+              <p class="slider__top-text">Surfing equipment</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="slider__top-item">
+          <div class="slider__top-inner">
+            <img class="slider__top-img" src="images/slider-img.jpg" alt="images">
+            <div class="slider__top-info">
+              <h2 class="slider__top-title">Health</h2>
+              <p class="slider__top-text">First aid kit and protection</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="slider__top-item">
+          <div class="slider__top-inner">
+            <img class="slider__top-img" src="images/slider-img.jpg" alt="images">
+            <div class="slider__top-info">
+              <h2 class="slider__top-title">Things</h2>
+              <p class="slider__top-text">Equipment and gadgets</p>
+            </div>
+          </div>
+        </div> 
+      </div>
+
+        <button class="slider-arrow slider-prev">&#10094;</button>
+        <button class="slider-arrow slider-next">&#10095;</button>
+
+    </section>
+
+    <section class="team" id="team">
+      <div class="container">
+        <h2 class="general__title team__title">OUR TEAM</h2>
+        <div class="team__inner">
+          <figure class="team__list">
+            <div class="team__img-wrapper">
+            <img class="team__img" src="images/mike.jpg" alt="mike">
+          </div>
+            <figcaption class="team__subtitle">
+              <strong class="team__name">Mike</strong>
+              <span class="team__text">Head instructor</span>
+            </figcaption> 
+          </figure>
+            <figure class="team__list">
+              <div class="team__img-wrapper">
+            <img class="team__img" src="images/mary.jpg" alt="mary">
+          </div>
+            <figcaption class="team__subtitle">
+              <strong class="team__name">Mary</strong>
+              <span class="team__text">instructor</span>
+          </figcaption>
+          </figure>          
+          <figure class="team__list">
+            <div class="team__img-wrapper">
+            <img class="team__img" src="images/olga.jpg" alt="olga">
+          </div>
+            <figcaption class="team__subtitle">
+              <strong class="team__name">Olga</strong>
+              <span class="team__text">instructor</span>
+          </figcaption>
+          </figure>          
+      </div>
+      </div>
+    </section>
+
+    <section class="packages" id="packages">
+      <div class="container">
+        <h2 class="general__title packages__title">SERVICE PACKAGES</h2>
+        <ul class="packages__list">
+          <li class="packages__item">
+            <h3 class="packages__subtitle">Standard</h3>
+            <p class="packages__text">Accommodation at the villa for 6 nights </p>
+            <p class="packages__text">Standard room category</p>
+            <p class="packages__text">Training equipment</p>
+            <p class="packages__text">Surf training: 5 training sessions of 2 hours</p>
+            <p class="packages__text">Insurance</p>
+            <p class="packages__text">Party with treats and disco</p>
+            
+            <h4 class="packages__price packages__price-bottom">
+              <strong class="packages__number">450</strong>
+              <span class="packages__dollar">$</span>
+            </h4>            
+          </li>
+          <li class="packages__item">
+            <h3 class="packages__subtitle">Pro</h3>
+            <p class="packages__text">Accommodation at the villa for 6 nights</p>
+            <p class="packages__text">Luxury room category</p>
+            <p class="packages__text">Training equipment</p>
+            <p class="packages__text">Surf training: 8 training sessions of 2 hours</p>
+            <p class="packages__text">Insurance</p>
+            <p class="packages__text">Party with treats and disco</p>
+            <p class="packages__text">Flight Tenerife - Lanzarote - Tenerife </p>
+            <p class="packages__text">Breakfasts at the villa</p>
+            
+            <h4 class="packages__price">
+              <strong class="packages__number">950</strong>
+              <span class="packages__dollar">$</span>
+            </h4>           
+          </li>
+          <li class="packages__item">
+            <h3 class="packages__subtitle">Master</h3>
+            <p class="packages__text">Accommodation at the villa for 8 nights</p>
+            <p class="packages__text">Luxury room category</p>
+            <p class="packages__text">Training equipment</p>
+            <p class="packages__text">Surf training: 16 training sessions of 2 hours</p>
+            <p class="packages__text">Insurance</p>
+            <p class="packages__text">Party with treats and disco</p>
+            <p class="packages__text">Flight Tenerife - Lanzarote - Tenerife </p>
+            <p class="packages__text">Breakfasts and dinners at the villa</p>
+            
+            <h4 class="packages__price">
+              <strong class="packages__number">1450</strong>
+              <span class="packages__dollar">$</span>
+            </h4>            
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="bid" id="bid">
+      <div class="container">
+        <h2 class="general__title form__title">SUBMIT AN APPLICATION</h2>
+        <div class="bid__inner">
+          <form class="bid__form" action="">
+            <input class="form__name" type="text" placeholder="Name" id="name">
+            <small class="error-msg" id="nameError"></small>
+            <input class="form__phone" type="tel" placeholder="Phone" id="phone">
+            <small class="error-msg" id="phoneError"></small>
+            <textarea class="form__message" placeholder="Leave a message and we will contact you" name=""></textarea>
+            <button class="form__btn" type="submit">SEND</button>
+          </form>
+          <div class="bid-contacts">
+            <p>Have a question? <br> You can contact us:</p>
+            <p>WhatsApp, Viber, Telegram <br>
+              <a class="bid-contacts__link" href="tel:+34674863788" type="">+3 467 486-37-88</a>
+            </p>
+            <address>Avenida grandes playas 79,<br> 
+              Corralejo la Oliva Fuerteventura,<br> 
+              Spain. 35660</address>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <nav class="footer__nav">
+      <ul class="footer__list">
+        <li class="footer__item">
+          <div class="footer__social">
+            <a class="footer__link" href="#">INSTAGRAM</a>
+            <img class="footer__img" src="images/icon-instagram48.svg" alt="instagram">
+          </div>
+        </li>
+        <li class="footer__item">
+          <div class="footer__social">
+            <a class="footer__link" href="#">FACEBOOK</a>
+            <img class="footer__img" src="images/icon-facebook48.svg" alt="facebook">
+          </div>
+        </li>
+        <li class="footer__item">
+          <div class="footer__social">
+            <a class="footer__link" href="#">YOUTUBE</a>
+            <img class="footer__img" src="images/icon-youtube48.svg" alt="youtube">
+          </div>
+        </li>
+      </ul>
+    </nav>
+    <div class="footer__logo">
+      <a class="footer__logo-link" href="#">
+        <img class="footer__logo-img" src="images/footer-logo.svg" alt="logo">
+      </a>
+    </div>
+  </footer>
+
+  <div class="modal" id="successModal">
+  <div class="modal__content">
+    <span class="modal__close">&times;</span>
+    <h2>Thank you!</h2>
+    <p>We will contact you shortly.</p>
+  </div>
+</div>
+
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
